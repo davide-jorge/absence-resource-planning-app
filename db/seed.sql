@@ -1,9 +1,7 @@
 -- =====================================================================
--- Seed: rule parameters + calendar days. Run AFTER schema.sql.
--- Users are NOT seeded here: password hashes must come from the app's
--- Argon2id hasher (a dev-only seeder in the Api, issue #8).
+-- Seed: rule parameters + calendar days
 -- All values are admin-editable later; a new value gets a new
--- effective_from and never rewrites history.
+-- effective_from and never rewrites history
 -- =====================================================================
 insert into policy_parameters (key, value, effective_from) values
                                                                -- general
@@ -39,15 +37,15 @@ insert into policy_parameters (key, value, effective_from) values
                                                                ('supplement.raised_percent',         '0.95',                     '2020-09-01'),
                                                                ('supplement.raised_percent',         '1.48',                     '2024-05-01');
 
--- Calendar days. Easter-dependent dates differ every year: verify them and
--- let the Admin add further years in the app (issue #35).
+-- Calendar days. Easter-dependent dates differ every year
+-- verify them and let the Admin add further years in the app
 insert into holiday_calendar (holiday_date, name, kind) values
                                                             ('2026-12-24', 'Christmas Eve',        'company'),
                                                             ('2026-12-25', 'Christmas Day',        'public'),
                                                             ('2026-12-26', 'Second Christmas Day', 'public'),
                                                             ('2026-12-31', 'New Year''s Eve',      'company'),
                                                             ('2027-01-01', 'New Year''s Day',      'public'),
-                                                            ('2027-03-25', 'Maundy Thursday',      'public'),
+                                                            ('2027-03-25', 'Monday Thursday',      'public'),
                                                             ('2027-03-26', 'Good Friday',          'public'),
                                                             ('2027-03-28', 'Easter Sunday',        'public'),
                                                             ('2027-03-29', 'Easter Monday',        'public'),
