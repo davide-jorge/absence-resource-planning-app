@@ -1,5 +1,5 @@
 -- =====================================================================
--- Absence Resource Planning (Business Esbjerg) - SOURCE OF TRUTH
+-- Absence Resource Planning App (Business Esbjerg) - SOURCE OF TRUTH
 -- Workflow: edit this file -> run it against the database -> run the
 -- linq2db scaffold. Never create or alter schema from C#.
 -- Then run seed.sql for parameters and holidays.
